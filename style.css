@@ -1,0 +1,77 @@
+/*
+Theme Name: DeveloperPortfolio
+Theme URI: https://example.com/developerportfolio
+Author: Md. Sakib
+Author URI: https://example.com
+Description: A modern, developer-focused WordPress theme for showcasing projects, blog posts, and a portfolio. Built with accessibility and performance in mind.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: developerportfolio
+Tags: portfolio, blog, responsive, accessibility, custom-logo, custom-menu
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Poppins:wght@300;400;600&display=swap');
+
+:root{
+  --accent:#0ea5a4;
+  --bg:#ffffff;
+  --muted:#6b7280;
+  --radius:12px;
+  --max-width:1100px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  font-family: "Poppins", "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin:0;
+  padding:0;
+  color:#111827;
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.6;
+}
+
+.site {
+  max-width:var(--max-width);
+  margin:32px auto;
+  padding:0 20px;
+}
+
+/* Header */
+.site-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  margin-bottom:28px;
+}
+.site-branding{display:flex;align-items:center;gap:12px}
+.site-title{font-weight:700;font-size:1.25rem;margin:0}
+.site-description{font-size:0.9rem;color:var(--muted);margin:0}
+
+/* Navigation */
+.main-navigation ul{list-style:none;padding:0;margin:0;display:flex;gap:12px}
+.main-navigation a{text-decoration:none;padding:8px 12px;border-radius:8px;color:inherit}
+.main-navigation a:hover{background:rgba(14,165,164,0.08);color:var(--accent)}
+
+/* Content */
+.content-area{display:grid;grid-template-columns:1fr 300px;gap:28px}
+.entry-card{border:1px solid #eef2f7;padding:18px;border-radius:12px;background:#fff;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+.entry-title{margin:0 0 8px 0;font-size:1.125rem}
+.entry-excerpt{color:var(--muted);margin:0}
+
+/* Sidebar */
+.widget{margin-bottom:18px}
+.widget-title{font-weight:600;margin-bottom:8px}
+
+/* Footer */
+.site-footer{margin-top:40px;padding-top:18px;border-top:1px solid #eef2f7;color:var(--muted);font-size:0.95rem;text-align:center;padding-bottom:40px}
+
+/* Responsive */
+@media (max-width:900px){
+  .content-area{grid-template-columns:1fr}
+  .site{margin:18px auto}
+}
